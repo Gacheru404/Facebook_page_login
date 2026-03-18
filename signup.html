@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facebook</title>
+    <link rel="stylesheet" href="fb.css" />
+    <link rel="icon" type="image/x-icon" href="/images/fb_icon_325x325.png" />
+  </head>
+
+  <body class="signup">
+    <div class="signup-wrapper">
+      <div class="top">
+        <div class="header">
+          <div>
+            <a href="login.html" class="back-link" aria-label="Back to login"
+              ><img
+                src="/images/backicon.png"
+                alt="backicon"
+                class="backiconpic"
+            /></a>
+          </div>
+          <img src="/images/images.png" alt="Meta's logo" class="meta-logo" />
+
+          <h3 class="started">Get started on Facebook</h3>
+
+          <p>
+            Create an account to connect with friends, family and communities of
+            people who share your interests.
+          </p>
+        </div>
+
+        <div class="new_account_creation">
+          <h4>Name</h4>
+          <div class="input_fields name-row">
+            <div class="signup-input-wrapper">
+              <input
+                id="first-name"
+                class="floating-field"
+                type="text"
+                placeholder=" "
+                required
+              />
+              <label for="first-name">First name</label>
+            </div>
+            <div class="signup-input-wrapper">
+              <input
+                id="surname"
+                class="floating-field"
+                type="text"
+                placeholder=" "
+                required
+              />
+              <label for="surname">Surname</label>
+            </div>
+          </div>
+          <p id="name-warning" class="name-warning">What's your name?</p>
+          <h4>
+            Date of birth
+
+            <!-- #TODO - add a pop-up message to explain why Facebook needs this information(DOB) and how it will be used. -->
+          </h4>
+
+          <div class="input_fields">
+            <select name="day" required>
+              <option value="" disabled selected hidden>Day</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14">14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+              <option value="18">18</option>
+              <option value="19">19</option>
+              <option value="20">20</option>
+              <option value="21">21</option>
+              <option value="22">22</option>
+              <option value="23">23</option>
+              <option value="24">24</option>
+              <option value="25">25</option>
+              <option value="26">26</option>
+              <option value="27">27</option>
+              <option value="28">28</option>
+              <option value="29">29</option>
+              <option value="30">30</option>
+              <option value="31">31</option>
+            </select>
+            <select name="month" id="dob-month" required>
+              <option value="" disabled selected hidden>Month</option>
+            </select>
+            <select name="year" id="dob-year" required>
+              <option value="" disabled selected hidden>Year</option>
+            </select>
+          </div>
+
+          <h4>Gender</h4>
+
+          <!-- #TODO - add a pop-up message to explain why Facebook needs this information(Gender) and how it will be used. -->
+          <div class="input_fields">
+            <select name="gender" required>
+              <option value="" disabled selected hidden>
+                Select your gender
+              </option>
+              <option value="custom">Custom</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+          </div>
+          <!-- TODO - add a dropdown menu for gender instead of using the text input type.     -->
+          <h4>Mobile number or email address</h4>
+          <div class="input_fields">
+            <div class="signup-input-wrapper">
+              <input
+                id="contact-info"
+                class="floating-field"
+                type="text"
+                placeholder=" "
+                required
+              />
+              <label for="contact-info">Mobile number or email address</label>
+            </div>
+          </div>
+          <p>
+            You may receive notifications from us.
+            <a
+              href="https://www.facebook.com/help/297947214257999/?helpref=uf_share"
+              >Learn why we ask for your contact information</a
+            >
+          </p>
+
+          <h4>Password</h4>
+          <div class="input_fields">
+            <div class="signup-input-wrapper">
+              <input
+                id="password-signup"
+                class="floating-field"
+                type="password"
+                placeholder=" "
+                required
+              />
+              <label for="password-signup">Password</label>
+            </div>
+          </div>
+
+          <p>
+            People who use our service may have uploaded your contact
+            information to Facebook.
+            <a href="https://www.facebook.com/help/637205020878504"
+              >Learn more</a
+            >.
+          </p>
+          <p>
+            By tapping Submit, you agree to create an account and to Facebook's
+            <a href="https://www.facebook.com/terms.php">Terms</a>,
+            <a href="https://www.facebook.com/policy.php">Privacy Policy</a> and
+            <a href="https://www.facebook.com/help/cookies">Cookies Policy</a>.
+          </p>
+          <p>
+            The
+            <a href="https://www.facebook.com/policy.php">Privacy Policy </a>
+            describes the ways we can use the information we collect when you
+            create an account. For example, we use this information to provide,
+            personalise and improve our products, including ads.
+          </p>
+
+          <button type="submit" class="submit">Submit</button>
+          <button type="button" class="account">
+            I already have an account
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <nav>
+          <div class="links">
+            <a href="#" class="language-link">English (UK)</a>
+            <a href="https://www.facebook.com/#">Kiswahili</a>
+            <a href="https://www.facebook.com/#">Français (France)</a>
+            <a href="https://www.facebook.com/#">Español</a>
+            <a href="https://www.facebook.com/#">Português (Brasil)</a>
+            <a href="https://www.facebook.com/#">العربية</a>
+            <a href="https://www.facebook.com/#">Deutsch</a>
+            <a href="https://www.facebook.com/#" class="langue"
+              >More languages…</a
+            >
+          </div>
+          <div class="links2">
+            <span class="line-break"></span>
+            <a href="https://www.facebook.com/reg/">Sign up</a>
+            <a href="https://www.facebook.com/login/">Log in</a>
+            <a href="https://messenger.com/">Messenger</a>
+            <a href="https://www.facebook.com/lite/">Facebook Lite</a>
+            <a href="https://www.facebook.com/watch/">Video</a>
+            <a href="https://about.meta.com/technologies/meta-pay">Meta Pay</a>
+            <a href="https://www.meta.com/">Meta Store</a>
+            <a href="https://www.meta.com/quest/">Meta Quest</a>
+            <a href="https://www.meta.com/smart-glasses/">Ray-Ban Meta</a>
+            <a href="Meta AI">Meta AI</a>
+            <a href="https://www.instagram.com/">Instagram</a>
+            <a href="https://www.threads.com/">Threads</a>
+            <!-- <a href="https://www.facebook.com/votinginformationcenter/?entry_point=c2l0ZQ%3D%3D">Voting Information Centre</a> -->
+            <a
+              href="https://www.facebook.com/privacy/policy/?entry_point=facebook_page_footer"
+              class="pp"
+              >Privacy Policy</a
+            >
+          </div>
+          <div class="links3">
+            <span class="line-break"> </span>
+            <span class="line-break"></span>
+            <a
+              href="https://www.facebook.com/privacy/center/?entry_point=facebook_page_footer"
+              >Privacy Centre</a
+            >
+            <a href="https://www.facebook.com/about/">About</a>
+            <a
+              href="https://www.facebook.com/ad_campaign/landing.php?placement=pflo&campaign_id=402047449186&nav_source=unknown&extra_1=auto"
+              >Create ad</a
+            >
+            <a
+              href="https://www.facebook.com/pages/create/?ref_type=site_footer"
+              >Create Page</a
+            >
+            <a href="https://developers.facebook.com/?ref=pf">Developers</a>
+            <a href="https://www.facebook.com/careers/?ref=pf">Careers</a>
+            <a href="https://www.facebook.com/policies/cookies/">Cookies</a>
+            <a href="https://www.facebook.com/help/568137493302217"
+              >AdChoices</a
+            >
+            <a href="https://www.facebook.com/policies?ref=pf">Terms</a>
+            <a href="https://www.facebook.com/help/?ref=pf">Help</a>
+            <a href="https://www.facebook.com/help/637205020878504"
+              >Contact uploading and non-users</a
+            >
+          </div>
+        </nav>
+        <footer>
+            <p id="copyright-footer">Meta &copy; 2026</p>
+        </footer>
+      </div>
+    </div>
+    <script src="page.js"></script>
+  </body>
+</html>
